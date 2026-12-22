@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP SS22F06G5-G
+D Notation: ON-ON , Number of circuits: 2 circuits  ,Number of pins: 6 Contact: 2 contacts , Rated switching voltage: 50 V , Rated switching current: 0.5 A Mounting type: Board mounting , Electrical connection: Through-hole mounting
+K
+F https://akizukidenshi.com/download/ds/switronic/SS22F06G5-G_2.pdf
+$ENDCMP
+#
+#End Doc Library

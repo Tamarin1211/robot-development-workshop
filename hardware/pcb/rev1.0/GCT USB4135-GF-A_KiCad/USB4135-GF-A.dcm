@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP USB4135-GF-A
+D USB Connectors USBC Rec GF RA 6P SMT-SMT stakes 3.16mm
+K
+F https://ar.mouser.com/datasheet/2/837/usb4135-2930399.pdf
+$ENDCMP
+#
+#End Doc Library

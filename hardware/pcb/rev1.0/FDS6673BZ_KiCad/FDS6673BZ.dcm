@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP FDS6673BZ
+D Extended VGS range (-25V) for battery applications ; High performance trench technology for extremely low rDS(on) ; RoHS compliant ; Max rDS(on) = 7.8m, VGS = -10V, ID = -14.5A ; Max rDS(on) = 12m, VGS = -4.5V, ID = -12A ; High power and current handling capability ; HBM ESD protection level of 6.5kV typical (note 3)
+K
+F https://www.onsemi.com/pub/Collateral/FDS6673BZ-D.PDF
+$ENDCMP
+#
+#End Doc Library
